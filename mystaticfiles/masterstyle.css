@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(189, 253, 255);
+}
+
+h1{
+    color: rgb(255, 99, 99);
+    font-style: italic; 
+}
+
+p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20;
+}
