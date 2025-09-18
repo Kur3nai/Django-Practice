@@ -1,0 +1,28 @@
+{% load static%}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'example.css' %}">
+    <title>{% block title%}{% endblock %}</title>
+</head>
+<body>
+
+    <div class="topnav">
+        <a href="/">Home</a>
+        <a href="/members">Members</a>
+    </div>
+    
+    {% block content %}
+    {% endblock %}  
+    
+
+    <h1>What is {#this doing here#} {{ firstname }}</h1>
+    {% with firstname="Tobias" %}
+    <h1>Hello {{ firstname }}, how are you?</h1>    
+    {% endwith %}
+</body>
+{% include 'footer.html'%}
+</html>

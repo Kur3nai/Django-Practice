@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% for x in mymembers %}
+    <h1>{{x.firstname }} {{x.lastname}}</h1>
+        <li>Phone: {{x.phone}}</li>
+        <li>Joined Date: {{x.joined_date}}</li>
+    {% endfor %}
+</body>
+</html>
