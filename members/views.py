@@ -46,3 +46,4 @@ def testing2(request):
   }
   return HttpResponse(template.render(context, request)) 
 
+# Testing
